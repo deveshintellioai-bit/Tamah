@@ -1,0 +1,6 @@
+
+{
+  "name": "TAMAH.AI v2.2 – Intelligent Code Review Platform",
+  "description": "Comprehensive browser-based IDE with Gemini 3 Pro intelligence, Pyodide Python runtime, and tabbed workspace management.",
+  "requestFramePermissions": []
+}
